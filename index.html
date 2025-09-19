@@ -1,0 +1,86 @@
+<html lang="de">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scable=no">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-+0n0xVW2eSR5OomGNYDnhzAbDsOXxcvSN1TPprVMTNDbiYZCxYbOOl7+AMvyTG2x" crossorigin="anonymous">
+    <title>Spielehilfe</title>
+  </head> 
+  <style>
+    #pic{
+      background: url(Bilder/0.Banner/0.Startleiste.jpg) center no-repeat ;
+      background-size: cover;
+      height: 560px;
+      overflow: hidden;
+    }
+  </style>
+  <body>
+    <div id="pic" class="d-none d-sm-block"></div>
+    <!-- NAVIGATIONSLEISTE -->
+    < class="container-fluid">
+      <div class="row">
+        <nav class="navbar navbar-expand-md navbar-light sticky-top" style="background-color: rgba(15, 90, 143, 0.822);">
+          <div class="container-fluid">
+            <span class="navbar-brand"></span>
+                <div id=menue class="collapse navbar-collapse">
+                  <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center">
+                    <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <b>Galaxisbereiche</b>
+                      </a>
+                      <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="index.html">Galaxiskarte</a></li>
+                        <li><a class="dropdown-item" href="1.0 Kernwelten.html">Kernwelten</a></li>
+                        <li><a class="dropdown-item" href="2.0 Innerer Rand.html">Innerer Rand</a></li>
+                        <li><a class="dropdown-item" href="3.0 Mittlerer Rand.html">Mittlerer Rand</a></li>
+                        <li><a class="dropdown-item" href="4.0 Expansionsgebiet.html">Expansionsgebiet</a></li>
+                        <li><a class="dropdown-item" href="5.0 Unbekannte Regionen.html">Unbekannte Regionen</a></li>
+                        <li><a class="dropdown-item" href="6.0 Wilder Raum.html">Wilder Raum</a></li>
+                        <li><a class="dropdown-item" href="7.0 Sitz des Imperiums.html">Sitz des Imperiums</a></li>  
+                        <li><a class="dropdown-item" href="8.0 Äußerer Rand.html">Äußerer Rand</a></li>
+                        <li><a class="dropdown-item" href="9.0 Huttenraum.html">Huttenraum</a></li>
+                        <li><a class="dropdown-item" href="10.0 Asteroiden.html">Asteroiden in der Galaxis</a></li>
+                        <li><a class="dropdown-item" href="11.0 Raumschiffe in der Galaxis.html">Raumschiffe in der Galaxis</a></li> 
+                      </ul>
+                    </li>
+                    </li>
+                    <li class="nav-item">
+                      <a class="nav-link" href="12. Impressum.html"><b>Datenschutz und Impressum</b></a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+        </div>
+        <!-- SEITENINHALT -->
+        <div class="row">
+          <div class="col-sm-12">
+            <div class="card" style="width: 118.2rem">
+              <div class="card-body">
+                      <h4 class="card-title"><b>Spielehilfe zu Star Wars The Old Republic</b></h4>
+                      <p>Dieses HTML-Dokument soll als Unterstützung dienen um den Kodex im MMORPG SWTOR zu vervollständigen. Zurzeit (Mai 2023) kam es noch zu keiner 100% seitens
+                        BioWare in der Spielmaterie. Den bisherigen Stand kann man daher auf den jeweiligen Planetenseiten finden. Verbesserungsvorschläge kann ich auf Wunsch 
+                        einbringen, diese Vorschläge kann man mir unter astrola@web.de zusenden.</p>
+                      <p class="card-text"><small class="text-muted">Letztes Update 07.07.2023</small></p>
+                      <img src="Bilder/Galaxiskarte.jpg" alt="SWTOR Galaxis" class="img-fluid" style="width: 100%; height: 110%">
+              </div>
+              <br>
+            </div>
+          </div>
+        </div>
+        <!-- SEITENENDE -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-gtEjrD/SeCtmISkJkNUaaKMoLD0//ElJ19smozuHV6z3Iehds+3Ulb9Bn9Plx0x4" crossorigin="anonymous"></script>
+        <script>
+          $(".nav-item").click(function(){$("#menue").collapse('hide');
+          $("#menue .bg-primary").removeClass(".bg-primary");
+          $(this).addClass("bg-primary");
+        })
+          $(".dropdown").click(function(){
+          if(!$(this).hasClass("show")) return;
+            $("#menue li>bg-primary").removeClass("bg-primary");
+            $(this).addClass("bg-primary");
+          })
+        </script>
+      </body>
+    </html>
